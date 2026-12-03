@@ -1,0 +1,163 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    font-size: clamp(14px, 0.8vw + 11px, 18px);
+}
+
+:root {
+    color-scheme: dark;
+    --bg-body: hsl(226, 49%, 8%);
+    --bg-app: hsl(225, 29%, 14%);
+    --bg-search: hsl(225, 100%, 65%);
+    --bg-section: hsl(227, 19%, 19%);
+    --bg-input: hsl(228, 28%, 10%);
+    --bg-pill: hsl(226, 12%, 27%);
+
+    --border-color: hsl(225, 11%, 29%);
+
+    --text-color: hsl(224, 76%, 95%);
+    --text-muted: hsl(224, 14%, 74%);
+
+    --font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+body {
+    background-color: var(--bg-body);
+    font-family: var(--font-family);
+    color: var(--text-color);
+}
+
+.muted {
+    color: var(--text-muted);
+    font-weight: 350;
+}
+
+.app-container {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    width: 80%;
+    background-color: var(--bg-app);
+    margin: 2rem auto;
+    border: 2px solid var(--border-color);
+    border-radius: 1rem;
+    padding: 1rem;
+}
+
+.header {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.search-container {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.search-input {
+    width: 75%;
+    padding: 0.75rem;
+    font-size: 1.25rem;
+    font-weight: 500;
+    border: 1px solid var(--border-color);
+    border-radius: 1rem;
+    background-color: var(--bg-input);
+    color: var(--text-color);
+}
+
+.search-button {
+    width: 25%;
+    padding: 0.5rem 1rem;
+    font-size: 1.25rem;
+    font-weight: 500;
+    border: none;
+    border-radius: 1rem;
+    background-color: var(--bg-search);
+    color: var(--text-color);
+    cursor: pointer;
+    outline: none;
+}
+
+input:focus {
+    outline: none;
+}
+
+.weather-sections {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1rem;
+
+
+}
+
+.sections {
+    background-color: var(--bg-section);
+    border-radius: 1rem;
+    padding: 1rem;
+}
+
+.temperature {
+    font-weight: 1000;
+}
+
+.right-section {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    border: 1px solid var(--border-color);
+    border-radius: 1rem;
+}
+
+.weather-details {
+    display: flex;
+    gap: 1rem;
+}
+
+.pill {
+    padding: 0.2rem 0.5rem;
+    border-radius: 1rem;
+    background-color: var(--bg-pill);
+    color: var(--text-muted);
+    font-weight: 500;
+    font-size: 0.9rem;
+}
+
+.left-section {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    border: 1px solid var(--border-color);
+    border-radius: 1rem;
+}
+
+.left-section table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 0.3rem;
+    font-size: 0.9rem;
+}
+
+.left-section th,
+.left-section td {
+    text-align: left;
+    padding: 0.65rem 0.25rem;
+}
+
+.left-section th {
+    color: var(--text-muted);
+    font-weight: 600;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.left-section tbody tr {
+    border-bottom: 1px solid hsla(225, 11%, 29%, 0.4);
+}
+
+.left-section tbody tr:last-child {
+    border-bottom: none;
+}
