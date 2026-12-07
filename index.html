@@ -17,25 +17,27 @@
             <h1 class="header-title">My Weather App</h1>
             <p class="header-description muted">Get the latest weather updates in your area</p>
             <div class="search-container">
-                <input type="text" placeholder="Enter a city..." class="search-input" id="searchInput">
+                <input type="text" placeholder="enter a city..." class="search-input" id="searchInput">
                 <button class="search-button" id="searchButton">🔍 Search</button>
             </div>
         </header>
-
-        <main class="weather-sections" id="weatherSection">
+        <div id="erroe" class="erroe" hidden>
+            <p>❌ City not founded</p>
+        </div>
+        <main class="weather-sections" id="weatherSection" hidden>
 
             <section class="right-section sections">
-                <h3 id="cityCountry" class="city-country">Duisburg, Germany</h3>
-                <p class="lat-lon muted">Lat/Lon: <span id="latLon">31.95522, 35.94503</span></p>
-                <h2 class="temperature"><span id="tempValue">20</span>°C</h2>
+                <h3 id="cityCountry" class="city-country"></h3>
+                <p class="lat-lon muted">Lat/Lon: <span id="latLon"></span></p>
+                <h2 class="temperature"><span id="tempValue"></span>°C</h2>
                 <div class="weather-details">
-                    <span id="humidity" class="humidity pill" >Humidity: <span id="humidityValue">60</span>%</span>
-                    <span id="wind" class="wind pill">Wind: <span id="windValue">10</span> km/h</span>
+                    <span id="humidity" class="humidity pill">Humidity: <span id="humidityValue"></span>%</span>
+                    <span id="wind" class="wind pill">Wind: <span id="windValue"></span> km/h</span>
                 </div>
 
-                <p id="localTime" class="local-time muted">Local time: 2026-12-02T12:15 (Asia/Amman)</p>
+                <p id="localTime" class="local-time muted">Local time:</p>
             </section>
-            
+
             <section class="left-section sections">
                 <h3>7-Day Forecast</h3>
                 <table>
@@ -48,54 +50,6 @@
                         </tr>
                     </thead>
                     <tbody id="forecastBody">
-                        <tr>
-                            <td>2023-12-02</td>
-                            <td>20°C</td>
-                            <td>25°C</td>
-                            <td>10%</td>
-                        </tr>
-                        <tr>
-                            <td>2023-12-03</td>
-                            <td>18°C</td>
-                            <td>23°C</td>
-                            <td>30%</td>
-                        </tr>
-                        <tr>
-                            <td>2023-12-04</td>
-                            <td>19°C</td>
-                            <td>24°C</td>
-                            <td>20%</td>
-                        </tr>
-                        <tr>
-                            <td>2023-12-05</td>
-                            <td>17°C</td>
-                            <td>22°C</td>
-                            <td>40%</td>
-                        </tr>
-                        <tr>
-                            <td>2023-12-06</td>
-                            <td>16°C</td>
-                            <td>21°C</td>
-                            <td>50%</td>
-                        </tr>
-                        <tr>
-                            <td>2023-12-07</td>
-                            <td>15°C</td>
-                            <td>20°C</td>
-                            <td>60%</td>
-                        </tr>
-                        <tr>
-                            <td>2023-12-08</td>
-                            <td>14°C</td>
-                            <td>19°C</td>
-                            <td>70%</td>
-                        </tr>
-                        <tr>
-                            <td>2023-12-09</td>
-                            <td>13°C</td>
-                            <td>18°C</td>
-                            <td>80%</td>
-                        </tr>
                     </tbody>
                 </table>
             </section>
